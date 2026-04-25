@@ -1,0 +1,70 @@
+html, body {
+  margin: 0;
+  padding: 0;
+}
+canvas {
+  display: block;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #111;
+  overflow: hidden;
+}
+
+main {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Стилі консолі як в p5.js Editor */
+#console-container {
+  height: 160px;
+  background: #1e1e1e;
+  color: #bbbbbb;
+  font-family: 'Consolas', 'Monaco', monospace;
+  border-top: 2px solid #333;
+  display: flex;
+  flex-direction: column;
+}
+
+#console-header {
+  background: #2d2d2d;
+  color: #888;
+  padding: 6px 12px;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  border-bottom: 1px solid #333;
+}
+
+#custom-console {
+  padding: 10px;
+  overflow-y: auto;
+  flex-grow: 1;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.log-entry {
+  border-bottom: 1px solid #252525;
+  padding: 3px 0;
+  display: flex;
+}
+
+.log-entry::before {
+  content: "> ";
+  color: #4CAF50;
+  margin-right: 8px;
+  font-weight: bold;
+}
+
+canvas {
+  display: block;
+}
